@@ -1,0 +1,1 @@
+Just a GoogleScript (.gs) to extract Jira data.
